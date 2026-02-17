@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>Appointments List</h2>
+
+{% if appointments %}
+
+<table border="1" width="100%" cellpadding="10">
+    <tr>
+        <th>Patient Name</th>
+        <th>Doctor Name</th>
+        <th>Date</th>
+    </tr>
+
+    {% for a in appointments %}
+    <tr>
+        <td>{{ a.patient.name }}</td>
+        <td>{{ a.doctor.name }}</td>
+        <td>{{ a.date }}</td>
+    </tr>
+    {% endfor %}
+</table>
+
+{% else %}
+<p>No appointments found.</p>
+{% endif %}
+
+<br>
+<a href="/add_appointment">➕ Add New Appointment</a>
+
+{% endblock %}

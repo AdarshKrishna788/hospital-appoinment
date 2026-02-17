@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h2>Add Doctor</h2>
+<form method="POST">
+    Name: <input name="name" required>
+    Specialization: <input name="specialization">
+    Contact: <input name="contact">
+    <button type="submit">Save</button>
+</form>
+
+{% endblock %}
